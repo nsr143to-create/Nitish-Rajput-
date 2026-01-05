@@ -1,0 +1,2 @@
+# Nitish-Rajput-
+&lt;!DOCTYPE html> &lt;html> &lt;head>     &lt;title>Blow Candles&lt;/title> &lt;/head> &lt;body>     &lt;h1>Happy Birthday! Blow to Extinguish Candles&lt;/h1>     &lt;img id="cake" src="https://example.com/cake-with-candles.jpg" alt="Cake" style="width:300px;">     &lt;p>Click to start, then blow into your mic!&lt;/p>     &lt;button onclick="startBlowing()">Start Blowing&lt;/button> 
